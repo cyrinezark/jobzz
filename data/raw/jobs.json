@@ -1,0 +1,1212 @@
+[
+  {
+    "description": "Dans le cadre de projets d’innovation autour de la data et de l’intelligence artificielle, nous recherchons un(e) Data Scientist confirmé(e) pour intervenir sur des sujets à forte valeur ajoutée combinant Machine Learning, Deep Learning et IA Générative. L’objectif est de concevoir, développer et industrialiser des modèles d’IA permettant de répondre à des cas d’usage métiers concrets, tout en assurant leur performance, leur robustesse et leur mise en production. Le poste s’inscrit dans une dém…",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "latitude": 43.29834,
+    "company": {
+      "display_name": "EFFICIENT SOLUTION",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "id": "5777511589",
+    "contract_type": "permanent",
+    "salary_is_predicted": "0",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVEJZeGpPWjU4UkdXYXBSa2pmMm9DZyIsImkiOiI1Nzc3NTExNTg5In0.XyLtwfOdF12CsdJhcV-O6k2OtjnYV0sRNZU9W4aJBm4",
+    "title": "Data Scientist F/H",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois Informatique",
+      "tag": "it-jobs"
+    },
+    "longitude": 5.38322,
+    "salary_min": 45000,
+    "salary_max": 45000,
+    "created": "2026-06-26T11:34:39Z",
+    "redirect_url": "https://www.adzuna.fr/details/5777511589?utm_medium=api&utm_source=f9dcc8d2",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille"
+    }
+  },
+  {
+    "category": {
+      "tag": "it-jobs",
+      "label": "Emplois Informatique",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "latitude": 43.27002,
+    "title": "Chef de projet IA (H/F)",
+    "salary_is_predicted": "0",
+    "description": "Engagée dans la transformation numérique par l'Intelligence Artificielle, Klanik accompagne ses clients dans la conception et le déploiement de solutions intelligentes à forte valeur ajoutée. Les projets couvrent des domaines variés tels que l'automatisation des processus, l'analyse prédictive, le traitement du langage naturel (NLP), la vision par ordinateur ou encore l'aide à la décision. Dans un contexte de forte croissance et d'innovation continue, nous recherchons un Chef de Projet IA passi…",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4MTk2OTUyOSIsInMiOiJUQll4ak9aNThSR1dhcFJramYyb0NnIn0.3lvXSxX4e_m6kQG1yEqJmVlp_nvhWuDJf1we3NI1F6U",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "redirect_url": "https://www.adzuna.fr/details/5781969529?utm_medium=api&utm_source=f9dcc8d2",
+    "id": "5781969529",
+    "created": "2026-06-30T11:27:42Z",
+    "contract_type": "permanent",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille"
+    },
+    "contract_time": "full_time",
+    "longitude": 5.38169,
+    "company": {
+      "display_name": "KLANIK",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "title": "Chef de projet IA H/F",
+    "latitude": 43.27002,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois Informatique",
+      "tag": "it-jobs"
+    },
+    "description": "un collectif où chacun peut trouver sa place. En témoignent nos filiales : * Klanik Esport : club Esport & agence de gamification; * Korner : incubateur de startups tech; * Kampus : organisme de formation certifié Qualiopi * l'Act'In Klanik, rôles qui permettent à nos collaborateurs d'enrichir leur expérience et de faire vivre leurs passions, au-delà de leurs missions. Notre culture est résumée par cette phrase, souvent apposée sous notre logo : Human-Made Technology. La tech oui, mais une tech…",
+    "salary_is_predicted": "0",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4NTE5NTQ1NyIsInMiOiJUQll4ak9aNThSR1dhcFJramYyb0NnIn0.x8Kbp3f7w9C1vQv_3nJR-DtagAZf_jriuyGPTPPq4c0",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-07-02T10:13:42Z",
+    "id": "5785195457",
+    "redirect_url": "https://www.adzuna.fr/details/5785195457?utm_medium=api&utm_source=f9dcc8d2",
+    "contract_type": "contract",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "display_name": "Allauch, Marseille"
+    },
+    "longitude": 5.38169,
+    "company": {
+      "display_name": "Klanik",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "longitude": 5.38169,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Klanik"
+    },
+    "redirect_url": "https://www.adzuna.fr/details/5785195412?utm_medium=api&utm_source=f9dcc8d2",
+    "id": "5785195412",
+    "created": "2026-07-02T10:13:41Z",
+    "contract_type": "contract",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille"
+    },
+    "description": "un collectif où chacun peut trouver sa place. En témoignent nos filiales : * Klanik Esport : club Esport & agence de gamification; * Korner : incubateur de startups tech; * Kampus : organisme de formation certifié Qualiopi * l'Act'In Klanik, rôles qui permettent à nos collaborateurs d'enrichir leur expérience et de faire vivre leurs passions, au-delà de leurs missions. Notre culture est résumée par cette phrase, souvent apposée sous notre logo : Human-Made Technology. La tech oui, mais une tech…",
+    "salary_is_predicted": "0",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4NTE5NTQxMiIsInMiOiJUQll4ak9aNThSR1dhcFJramYyb0NnIn0.a-i3WaJ0oCFApez4KQ-5kBmJ3ekWAdEw8BZCTzpGujg",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois Informatique",
+      "tag": "it-jobs"
+    },
+    "title": "Product Owner Data H/F",
+    "latitude": 43.27002
+  },
+  {
+    "longitude": 5.38322,
+    "contract_time": "full_time",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Collective.work"
+    },
+    "created": "2026-06-30T03:50:48Z",
+    "id": "5781579591",
+    "redirect_url": "https://www.adzuna.fr/details/5781579591?utm_medium=api&utm_source=f9dcc8d2",
+    "contract_type": "contract",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille"
+    },
+    "salary_is_predicted": "0",
+    "description": "Description du poste  Contexte et Mission Générale Au sein de notre direction Data, nous recherchons un(e) Coach Agile Data pour accompagner la transformation de nos équipes et optimiser notre delivery. Votre mission principale sera de piloter nos différentes Squads Data (Data Engineers, Data Scientists, Analysts, Product Owners), d’aligner les processus opérationnels de delivery et de garantir le rythme ainsi que l'efficacité des sprints. Véritable facilitateur, vous ancrerez la culture agile …",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVEJZeGpPWjU4UkdXYXBSa2pmMm9DZyIsImkiOiI1NzgxNTc5NTkxIn0.qF9TPshu2OXVTep5bv_zvoLTqh3caBXXeZRg-ACWLeY",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "latitude": 43.29834,
+    "title": "Coach Agile Data - Freelance",
+    "category": {
+      "tag": "unknown",
+      "label": "Unknown",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    }
+  },
+  {
+    "latitude": 43.27002,
+    "title": "Chef de projet Data H/F",
+    "category": {
+      "tag": "it-jobs",
+      "label": "Emplois Informatique",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "description": "un collectif où chacun peut trouver sa place. En témoignent nos filiales : * Klanik Esport : club Esport & agence de gamification; * Korner : incubateur de startups tech; * Kampus : organisme de formation certifié Qualiopi * l'Act'In Klanik, rôles qui permettent à nos collaborateurs d'enrichir leur expérience et de faire vivre leurs passions, au-delà de leurs missions. Notre culture est résumée par cette phrase, souvent apposée sous notre logo : Human-Made Technology. La tech oui, mais une tech…",
+    "salary_is_predicted": "0",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4NTE5NTQ2NCIsInMiOiJUQll4ak9aNThSR1dhcFJramYyb0NnIn0.AJCR26xsiaG04JkA_tVLxJoWhvZHrPujYxAeMtnpRDM",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "id": "5785195464",
+    "created": "2026-07-02T10:13:42Z",
+    "redirect_url": "https://www.adzuna.fr/details/5785195464?utm_medium=api&utm_source=f9dcc8d2",
+    "location": {
+      "display_name": "Allauch, Marseille",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "contract_type": "contract",
+    "longitude": 5.38169,
+    "company": {
+      "display_name": "Klanik",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "description": "Nous poursuivons notre développement et recherchons actuellement un.e Data Engineer pour intervenir chez un de nos clients, dans le secteur bancaire. L’enjeu : structurer et industrialiser l’écosystème Data & ML sur Google Cloud Platform. Vous intervenez à la fois sur l’architecture, le build, le run et la structuration des bonnes pratiques. Industrialiser les pipelines data sur l’écosystème GCP Gérer les montées de version des services managés Garantir performance, capacité et fiabilité Dévelo…",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "latitude": 43.29834,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "CELAD-Aix-en-Provence"
+    },
+    "id": "5758267931",
+    "contract_type": "permanent",
+    "salary_is_predicted": "0",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVEJZeGpPWjU4UkdXYXBSa2pmMm9DZyIsImkiOiI1NzU4MjY3OTMxIn0.qN5Zt5zT8TWZF7ySdNSDdXvzbJNMnm-w4eYi6TtcLqk",
+    "title": "Data Engineer – GCP F/H",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois Informatique",
+      "tag": "it-jobs"
+    },
+    "longitude": 5.38322,
+    "salary_min": 45000,
+    "salary_max": 55000,
+    "created": "2026-06-10T10:56:18Z",
+    "redirect_url": "https://www.adzuna.fr/details/5758267931?utm_medium=api&utm_source=f9dcc8d2",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "display_name": "Allauch, Marseille"
+    }
+  },
+  {
+    "salary_min": 28000,
+    "longitude": 5.34528,
+    "salary_max": 35000,
+    "redirect_url": "https://www.adzuna.fr/details/5770496448?utm_medium=api&utm_source=f9dcc8d2",
+    "created": "2026-06-20T11:36:20Z",
+    "location": {
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ]
+    },
+    "salary_is_predicted": "0",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiVEJZeGpPWjU4UkdXYXBSa2pmMm9DZyIsImkiOiI1NzcwNDk2NDQ4In0.SU_-21yHfUu3TAEfwvrB9bYg_7oee15V0h32PoOqJ7w",
+    "category": {
+      "tag": "teaching-jobs",
+      "label": "Emplois Enseignement",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "title": "Ingénieur de recherche Sciences Numériques et IA F/H",
+    "company": {
+      "display_name": "UNIVERSITE D'AIX MARSEILLE",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "id": "5770496448",
+    "contract_type": "contract",
+    "description": "Efficacité des Robots Mobiles Autonomes pour le transport et le chargement / déchargement des équipements) : La conception mécanique d’une étagère intelligente de chargement / déchargement L’intégration d’un bras cobotique sur une base de robot mobile Mise en place de méthodes de diagnostic et de pronostic sur les robots Création d’un banc de test Mise en oeuvre d’une preuve de concept opérationnelle. Ce travail d’ingénieur se focalisera sur la mise en place de méthodes de diagnostic et pronost…",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "latitude": 43.36309
+  },
+  {
+    "title": "Data Engineer (H/F)",
+    "id": "5773361575",
+    "longitude": 5.38169,
+    "category": {
+      "tag": "it-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois Informatique"
+    },
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ]
+    },
+    "created": "2026-06-23T11:25:25Z",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Klanik"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRU1vSWplWjU4Ukd2UV9QYVBrbkgxZyIsImkiOiI1NzczMzYxNTc1In0.ouuWVPe1QBGeKK6VM-IuCheGHS-LxfPdavOOfYzaLAQ",
+    "contract_time": "full_time",
+    "description": "Dans le cadre du développement de notre plateforme data, nous recherchons un Data Engineer (H/F) expérimenté pour concevoir, développer et maintenir des pipelines de données robustes sur l'écosystème Azure, avec une forte composante autour de Microsoft Fabric. Vos missions principales seront les suivantes : - Concevoir, développer et maintenir des pipelines de données (ETL / ELT) - Intégrer des données provenant de sources multiples (API, bases de données, fichiers, etc.) - Mettre en place des …",
+    "contract_type": "permanent",
+    "latitude": 43.27002,
+    "redirect_url": "https://www.adzuna.fr/details/5773361575?utm_medium=api&utm_source=f9dcc8d2",
+    "salary_is_predicted": "0"
+  },
+  {
+    "salary_is_predicted": "0",
+    "redirect_url": "https://www.adzuna.fr/details/5507736331?utm_medium=api&utm_source=f9dcc8d2",
+    "latitude": 43.30252,
+    "description": "Passionné(e) par la tech, le numérique et l’innovation ? Rejoignez les 1 800 collaborateurs de Smile , leader européen de l’intégration open source , répartis dans 20 agences à travers 9 pays. L’esprit collaboratif et le partage de connaissances sont au cœur de notre ADN. Nos experts repoussent chaque jour les limites de l’open source pour construire un numérique plus intelligent, performant et responsable. Ici, on ne se contente pas de suivre les tendances, on les crée ! Rejoignez-nous et part…",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Smile Group"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRU1vSWplWjU4Ukd2UV9QYVBrbkgxZyIsImkiOiI1NTA3NzM2MzMxIn0.3JF9Jch9CffMmGLIXpM_P7Pmzl4os3VOVbzwWTMi9xQ",
+    "created": "2025-11-21T18:01:42Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille"
+    },
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "unknown",
+      "label": "Unknown"
+    },
+    "longitude": 5.37599,
+    "id": "5507736331",
+    "title": "DATA Engineer H/F"
+  },
+  {
+    "category": {
+      "label": "Emplois Informatique",
+      "tag": "it-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "created": "2026-06-25T10:04:57Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "display_name": "Allauch, Marseille",
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "id": "5775966260",
+    "longitude": 5.38169,
+    "title": "Data Engineer H/F",
+    "latitude": 43.27002,
+    "salary_is_predicted": "0",
+    "redirect_url": "https://www.adzuna.fr/details/5775966260?utm_medium=api&utm_source=f9dcc8d2",
+    "description": "Depuis sa création, KLANIK s'est donnée pour mission de conjuguer expertise technologique et authenticité. Ce pari audacieux, né à Marseille en 2011, en France, s'est transformé en une aventure internationale qui compte aujourd'hui plus de 800 collaborateurs, des implantations dans 10 pays et des filiales innovantes. Nous rejoignons en 2026 le groupe ALTEN, acteur mondial de l'ingénierie et des services numériques. Notre rôle : recruter les meilleurs talents & les connecter à nos clients pour l…",
+    "contract_type": "contract",
+    "company": {
+      "display_name": "Klanik",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc3NTk2NjI2MCIsInMiOiJFTW9JamVaNThSR3ZRX1BhUGtuSDFnIn0.BKAVYOk6GftvzAX5R-VbUxhZQZDblJYa-HklzVYJQW4"
+  },
+  {
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-06-16T11:34:43Z",
+    "location": {
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ]
+    },
+    "salary_max": 49000,
+    "description": "Nous recherchons dans le cadre de notre développement, une personne qui aura la charge de la mise en place de la solution Bineo auprès des nouveaux clients. Piloter le projet d'intégration Bineo : Être l’interlocuteur principal de nos clients pendant les phases de mises en service de Bineo. Animer des réunions avec les équipes métier du client de manière à affiner la demande. Accompagner et guider le client pour extraire la donnée nécessaire de leur(s) solution(s) de gestion(s). Qualifier et va…",
+    "redirect_url": "https://www.adzuna.fr/details/5765361302?utm_medium=api&utm_source=f9dcc8d2",
+    "latitude": 43.36309,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "UDICAT"
+    },
+    "longitude": 5.34528,
+    "id": "5765361302",
+    "salary_min": 44000,
+    "category": {
+      "label": "Emplois Informatique",
+      "tag": "it-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "title": "Data Engineer F/H",
+    "contract_type": "permanent",
+    "salary_is_predicted": "0",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRU1vSWplWjU4Ukd2UV9QYVBrbkgxZyIsImkiOiI1NzY1MzYxMzAyIn0.LcYX-jBDN3hG4YWFV5eCte-kTkVR3g65tgYdXROX5rg"
+  },
+  {
+    "redirect_url": "https://www.adzuna.fr/details/5758267931?utm_medium=api&utm_source=f9dcc8d2",
+    "latitude": 43.29834,
+    "description": "Nous poursuivons notre développement et recherchons actuellement un.e Data Engineer pour intervenir chez un de nos clients, dans le secteur bancaire. L’enjeu : structurer et industrialiser l’écosystème Data & ML sur Google Cloud Platform. Vous intervenez à la fois sur l’architecture, le build, le run et la structuration des bonnes pratiques. Industrialiser les pipelines data sur l’écosystème GCP Gérer les montées de version des services managés Garantir performance, capacité et fiabilité Dévelo…",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "CELAD-Aix-en-Provence"
+    },
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille"
+    },
+    "created": "2026-06-10T10:56:18Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_max": 55000,
+    "salary_is_predicted": "0",
+    "contract_type": "permanent",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc1ODI2NzkzMSIsInMiOiJFTW9JamVaNThSR3ZRX1BhUGtuSDFnIn0.yfcUZ1rtRSmQjl6MgIy4W-FSg1zz6KyBfHJzSXO5qe0",
+    "category": {
+      "label": "Emplois Informatique",
+      "tag": "it-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "salary_min": 45000,
+    "longitude": 5.38322,
+    "id": "5758267931",
+    "title": "Data Engineer – GCP F/H"
+  },
+  {
+    "salary_max": 500,
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille"
+    },
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-06-30T03:50:50Z",
+    "contract_time": "full_time",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Collective.work"
+    },
+    "latitude": 43.29834,
+    "redirect_url": "https://www.adzuna.fr/details/5781579684?utm_medium=api&utm_source=f9dcc8d2",
+    "description": "Description du poste Taux journalier (TJM): 500 Dans le cadre du renforcement d'une équipe Data européenne, nous recherchons un(e) Data Engineer Senior pour concevoir, développer et maintenir des plateformes et produits de données évolutifs, destinés à répondre aux besoins métiers en matière de pilotage, de reporting et d'analyse. Vous interviendrez sur l'ensemble de la chaîne de valeur Data, de l'ingestion des données jusqu'à leur mise à disposition pour les équipes métiers et BI. Vos principa…",
+    "title": "Data Engineer - Senior - Marseille - Freelance",
+    "salary_min": 500,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "unknown",
+      "label": "Unknown"
+    },
+    "id": "5781579684",
+    "longitude": 5.38322,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4MTU3OTY4NCIsInMiOiJFTW9JamVaNThSR3ZRX1BhUGtuSDFnIn0.Sk7x5uH76LC4TZAI9DphooSa7ovskx0Lfdp_UxjmERw",
+    "salary_is_predicted": "0",
+    "contract_type": "contract"
+  },
+  {
+    "title": "Product Owner Data H/F",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "it-jobs",
+      "label": "Emplois Informatique"
+    },
+    "created": "2026-07-02T10:13:41Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ]
+    },
+    "id": "5785195412",
+    "longitude": 5.38169,
+    "company": {
+      "display_name": "Klanik",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiRU1vSWplWjU4Ukd2UV9QYVBrbkgxZyIsImkiOiI1Nzg1MTk1NDEyIn0.blhc8XVXr2IUrQSlW8oxgOtZNQhbU9E1m-SGR9w5xX0",
+    "latitude": 43.27002,
+    "salary_is_predicted": "0",
+    "redirect_url": "https://www.adzuna.fr/details/5785195412?utm_medium=api&utm_source=f9dcc8d2",
+    "contract_type": "contract",
+    "description": "un collectif où chacun peut trouver sa place. En témoignent nos filiales : * Klanik Esport : club Esport & agence de gamification; * Korner : incubateur de startups tech; * Kampus : organisme de formation certifié Qualiopi * l'Act'In Klanik, rôles qui permettent à nos collaborateurs d'enrichir leur expérience et de faire vivre leurs passions, au-delà de leurs missions. Notre culture est résumée par cette phrase, souvent apposée sous notre logo : Human-Made Technology. La tech oui, mais une tech…"
+  },
+  {
+    "description": "Engagée dans la transformation numérique par l'Intelligence Artificielle, Klanik accompagne ses clients dans la conception et le déploiement de solutions intelligentes à forte valeur ajoutée. Les projets couvrent des domaines variés tels que l'automatisation des processus, l'analyse prédictive, le traitement du langage naturel (NLP), la vision par ordinateur ou encore l'aide à la décision. Dans un contexte de forte croissance et d'innovation continue, nous recherchons un Chef de Projet IA passi…",
+    "contract_type": "permanent",
+    "latitude": 43.27002,
+    "redirect_url": "https://www.adzuna.fr/details/5781969529?utm_medium=api&utm_source=f9dcc8d2",
+    "salary_is_predicted": "0",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4MTk2OTUyOSIsInMiOiJFTW9JamVaNThSR3ZRX1BhUGtuSDFnIn0.bnLD-3FOUE5VBiANRSTonOhp5B-uP3Bn-9XvdhcFOYs",
+    "company": {
+      "display_name": "KLANIK",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "contract_time": "full_time",
+    "id": "5781969529",
+    "longitude": 5.38169,
+    "category": {
+      "label": "Emplois Informatique",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "it-jobs"
+    },
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "location": {
+      "display_name": "Allauch, Marseille",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ]
+    },
+    "created": "2026-06-30T11:27:42Z",
+    "title": "Chef de projet IA (H/F)"
+  },
+  {
+    "title": "Coach Agile Data - Freelance",
+    "category": {
+      "label": "Unknown",
+      "tag": "unknown",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "created": "2026-06-30T03:50:48Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille"
+    },
+    "id": "5781579591",
+    "longitude": 5.38322,
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Collective.work"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4MTU3OTU5MSIsInMiOiJFTW9JamVaNThSR3ZRX1BhUGtuSDFnIn0.E2DF1Xc8fYsmNxsvWyAlKoXLz9gkuMgmnJNHUlohwSc",
+    "contract_time": "full_time",
+    "latitude": 43.29834,
+    "redirect_url": "https://www.adzuna.fr/details/5781579591?utm_medium=api&utm_source=f9dcc8d2",
+    "salary_is_predicted": "0",
+    "description": "Description du poste  Contexte et Mission Générale Au sein de notre direction Data, nous recherchons un(e) Coach Agile Data pour accompagner la transformation de nos équipes et optimiser notre delivery. Votre mission principale sera de piloter nos différentes Squads Data (Data Engineers, Data Scientists, Analysts, Product Owners), d’aligner les processus opérationnels de delivery et de garantir le rythme ainsi que l'efficacité des sprints. Véritable facilitateur, vous ancrerez la culture agile …",
+    "contract_type": "contract"
+  },
+  {
+    "created": "2026-07-02T11:37:34Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "location": {
+      "display_name": "Allauch, Marseille",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ]
+    },
+    "salary_max": 50000,
+    "description": "CITECH recrute ! Vous souhaitez mettre vos compétences techniques au service d’un projet d’envergure dans un environnement à très haute disponibilité et dans un domaine réglementé ? Alors cette mission est faite pour vous ! Nous recherchons un(e) Administrateur Modern Data Platform / Ingénieur Data (H/F) pour renforcer l'équipe de l’un de nos clients majeurs dans le secteur des services en ligne. Description du poste Vos missions seront les suivantes : Assurer la maintenance, l'évolution et le …",
+    "latitude": 43.29834,
+    "redirect_url": "https://www.adzuna.fr/details/5785270722?utm_medium=api&utm_source=f9dcc8d2",
+    "company": {
+      "display_name": "CITECH",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "id": "5785270722",
+    "longitude": 5.38322,
+    "salary_min": 40000,
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "it-jobs",
+      "label": "Emplois Informatique"
+    },
+    "title": "Administrateur Modern Data Platform / Ingénieur Data F/H",
+    "contract_type": "permanent",
+    "salary_is_predicted": "0",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4NTI3MDcyMiIsInMiOiJFTW9JamVaNThSR3ZRX1BhUGtuSDFnIn0.RTZ0JelrnrQzhMr2fATBzroCekVm6znSCSydrnHcBgY"
+  },
+  {
+    "redirect_url": "https://www.adzuna.fr/details/5785195464?utm_medium=api&utm_source=f9dcc8d2",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "longitude": 5.38169,
+    "latitude": 43.27002,
+    "id": "5785195464",
+    "category": {
+      "tag": "it-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois Informatique"
+    },
+    "title": "Chef de projet Data H/F",
+    "description": "un collectif où chacun peut trouver sa place. En témoignent nos filiales : * Klanik Esport : club Esport & agence de gamification; * Korner : incubateur de startups tech; * Kampus : organisme de formation certifié Qualiopi * l'Act'In Klanik, rôles qui permettent à nos collaborateurs d'enrichir leur expérience et de faire vivre leurs passions, au-delà de leurs missions. Notre culture est résumée par cette phrase, souvent apposée sous notre logo : Human-Made Technology. La tech oui, mais une tech…",
+    "salary_is_predicted": "0",
+    "contract_type": "contract",
+    "location": {
+      "display_name": "Allauch, Marseille",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ]
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiTUxhWGplWjU4UkdlSFkxRWxjY2Z2ZyIsImkiOiI1Nzg1MTk1NDY0In0.lU-qirfjG9gdYMluCvgOpJrXhBSIVkQyDOm4EzBRfT8",
+    "created": "2026-07-02T10:13:42Z",
+    "company": {
+      "display_name": "Klanik",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "longitude": 5.38169,
+    "redirect_url": "https://www.adzuna.fr/details/5785195457?utm_medium=api&utm_source=f9dcc8d2",
+    "salary_is_predicted": "0",
+    "description": "un collectif où chacun peut trouver sa place. En témoignent nos filiales : * Klanik Esport : club Esport & agence de gamification; * Korner : incubateur de startups tech; * Kampus : organisme de formation certifié Qualiopi * l'Act'In Klanik, rôles qui permettent à nos collaborateurs d'enrichir leur expérience et de faire vivre leurs passions, au-delà de leurs missions. Notre culture est résumée par cette phrase, souvent apposée sous notre logo : Human-Made Technology. La tech oui, mais une tech…",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille"
+    },
+    "contract_type": "contract",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiTUxhWGplWjU4UkdlSFkxRWxjY2Z2ZyIsImkiOiI1Nzg1MTk1NDU3In0.sLznnaT0XFR2GQe1WF1QCxyTwUlyWNty1ZDDsM6fGgg",
+    "created": "2026-07-02T10:13:42Z",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Klanik"
+    },
+    "latitude": 43.27002,
+    "title": "Chef de projet IA H/F",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois Informatique",
+      "tag": "it-jobs"
+    },
+    "id": "5785195457"
+  },
+  {
+    "created": "2024-12-11T08:50:27Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNDk3MTY0NzE2MCIsInMiOiJNTGFYamVaNThSR2VIWTFFbGNjZnZnIn0.byJzgXA_JW7wQlNzusyBVy9KVusd6eDTBvHLO3Zlzj0",
+    "description": "L'offre Secteurs Automobile, Aéronautique, Spatial, Défense & Sécurité, Ferroviaire, Télécommunications, Energie, Services & Systèmes d'Informations, Chimie / Pétrochimie, Digital & E-Commerce, Naval, Machines & Industrie Lourde, Pharmaceutique / Biotechnologie, Banque & Assurance, BTP Missions à réaliser * Développer et maintenir des API performantes en Python avec FastAPI * Gérer les interactions avec MongoDB et Redis * Implémenter et superviser la gestion des tâches asynchrones avec Celery *…",
+    "salary_is_predicted": "0",
+    "contract_type": "permanent",
+    "salary_max": 65000,
+    "latitude": 43.36309,
+    "title": "Lead Développeur Python - Secteur de l'IA H/F",
+    "salary_min": 50000,
+    "redirect_url": "https://www.adzuna.fr/details/4971647160?utm_medium=api&utm_source=f9dcc8d2",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "contract_time": "full_time",
+    "location": {
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ]
+    },
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois Vente",
+      "tag": "sales-jobs"
+    },
+    "id": "4971647160",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "longitude": 5.34528
+  },
+  {
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "display_name": "Allauch, Marseille",
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "contract_time": "full_time",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Externatic"
+    },
+    "id": "5728441238",
+    "category": {
+      "tag": "it-jobs",
+      "label": "Emplois Informatique",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "longitude": 5.38169,
+    "salary_is_predicted": "0",
+    "description": "Présentation de la société Crée il y a 15 ans, Externatic est l'un des 1ers cabinets de recrutement spécialisés \"Informatique, Data & Cybersécurité\" à voir le jour en France. Notre credo est simple : \"permettre à nos candidats, via notre réseau, d'accéder au marché caché et d'être recruté uniquement au sein d'entreprises finales (0% d'ESN) \" . Externatic en bref : 15 ans de professionnalisme sur le recrutement \"tech\" externalisé pour des entreprises HORS ESN Près de 300 postes ouverts en perman…",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTcyODQ0MTIzOCIsInMiOiJNTGFYamVaNThSR2VIWTFFbGNjZnZnIn0.zRz2_uCVnucXlTV9V4THfuRYyvyCBFRD2w9XMbwNRO0",
+    "created": "2026-05-13T22:57:25Z",
+    "latitude": 43.27002,
+    "salary_max": 50000,
+    "salary_min": 45000,
+    "title": "Product Owner Paie",
+    "redirect_url": "https://www.adzuna.fr/details/5728441238?utm_medium=api&utm_source=f9dcc8d2"
+  },
+  {
+    "salary_min": 45000,
+    "title": "Product Owner Paie F/H",
+    "latitude": 43.36309,
+    "salary_max": 45000,
+    "contract_type": "permanent",
+    "salary_is_predicted": "0",
+    "description": "Accompagnée par le cabinet de recrutement Externatic, cette entreprise conçoit et déploie des solutions SIRH en mode SaaS, pensées pour simplifier et moderniser le quotidien des équipes Ressources Humaines. Forte d’une expertise croisée entre métier RH et technologies web, elle s’adresse principalement à des organisations de taille intermédiaire, en leur proposant des solutions clés en main, robustes et évolutives. Portée par une culture d’innovation et une volonté constante d’amélioration, cet…",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiTUxhWGplWjU4UkdlSFkxRWxjY2Z2ZyIsImkiOiI1NzY1MzYxMDM0In0.gGGIZ4WjUZ9lDTE-s7ZJlgcm72Fte8YU42pphksLw_k",
+    "created": "2026-06-16T11:34:39Z",
+    "redirect_url": "https://www.adzuna.fr/details/5765361034?utm_medium=api&utm_source=f9dcc8d2",
+    "id": "5765361034",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois Consultants",
+      "tag": "consultancy-jobs"
+    },
+    "location": {
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ]
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Externatic"
+    },
+    "longitude": 5.34528,
+    "__CLASS__": "Adzuna::API::Response::Job"
+  },
+  {
+    "created": "2026-01-31T21:44:10Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTYwNzgzMzI3NSIsInMiOiJNTGFYamVaNThSR2VIWTFFbGNjZnZnIn0.tWsTe8PkNrQWJVkfexpPs_j1pu7piLXf4OWacmBnVvQ",
+    "company": {
+      "display_name": "PricewaterhouseCoopers",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "salary_is_predicted": "0",
+    "description": "Job Description & Summary PwC, cabinet pluridisciplinaire, rassemble 7 000 collaborateurs en France et au Maghreb, au sein d’un réseau mondial de plus de 364 000 personnes dans 136 pays. Chaque jour, nous exerçons des métiers d’excellence pour concrétiser notre ambition : être utiles à nos clients et accélérateurs de mouvement. Dans un monde en constante évolution, nous investissons dans le développement de nos équipes avec une proposition de valeur forte : Grow here . Go further . Un engagemen…",
+    "contract_time": "full_time",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ],
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "latitude": 43.36309,
+    "title": "Manager IA F/H",
+    "category": {
+      "label": "Emplois Consultants",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "consultancy-jobs"
+    },
+    "id": "5607833275",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "longitude": 5.34528,
+    "redirect_url": "https://www.adzuna.fr/details/5607833275?utm_medium=api&utm_source=f9dcc8d2"
+  },
+  {
+    "title": "ET20A Technicien Instrumentation Essais En Vol (IEV) (h/f)",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Unknown",
+      "tag": "unknown"
+    },
+    "id": "5751129848",
+    "latitude": 43.36309,
+    "company": {
+      "display_name": "Airbus",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc1MTEyOTg0OCIsInMiOiJNTGFYamVaNThSR2VIWTFFbGNjZnZnIn0.MEE13rIZdRC0GDyKcNkyaUyQiXAZ6-KaY__s-tjj6ng",
+    "created": "2026-06-03T23:22:57Z",
+    "location": {
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ]
+    },
+    "contract_time": "full_time",
+    "description": "Job Description: Envolez-vous avec Airbus Helicopters ! Airbus Helicopters recherche un(e) Technicien(ne) Instrumentation Essais en Vol (f/h) pour rejoindre notre service Instrumentation d’essais en vol basé à Marignane, France . Rejoignez-nous pour façonner l'avenir de l'aéronautique et contribuer à protéger des vies lors des missions accomplies grâce à nos hélicoptères. Le site de Marignane, 3ème site industriel français, près de Marseille et d'Aix-en-Provence se transforme en profondeur pour…",
+    "salary_is_predicted": "0",
+    "redirect_url": "https://www.adzuna.fr/details/5751129848?utm_medium=api&utm_source=f9dcc8d2",
+    "longitude": 5.34528,
+    "__CLASS__": "Adzuna::API::Response::Job"
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiTUxhWGplWjU4UkdlSFkxRWxjY2Z2ZyIsImkiOiI1NzU5MDM5NDQ3In0.s8QahI6IWOHNuKZcgB4igU292Kx9dG3c1B8V6CpRnYw",
+    "created": "2026-06-10T23:04:46Z",
+    "company": {
+      "display_name": "Société Internationale des Moteurs Baudouin",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "description": "Description For more than a century, Moteurs Baudouin has been designing, manufacturing and marketing high-quality marine and industrial engines that are recognised the world over. Founded in 1918 in France, our company was built on the values of excellence, reliability and a passion for engineering. A key player in the maritime and energy sectors, we have combined tradition and innovation to meet the needs of our customers. With subsidiaries and partners on five continents, Moteurs Baudouin is…",
+    "salary_is_predicted": "0",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Aubagne-Ouest, Marseille",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Aubagne-Ouest"
+      ]
+    },
+    "latitude": 43.21601,
+    "title": "Ingénieur Calibration – Power Generation / Calibration Engineer – Power Generation H/F",
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois Fabrication",
+      "tag": "manufacturing-jobs"
+    },
+    "id": "5759039447",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "longitude": 5.53863,
+    "redirect_url": "https://www.adzuna.fr/details/5759039447?utm_medium=api&utm_source=f9dcc8d2"
+  },
+  {
+    "category": {
+      "tag": "hr-jobs",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Emplois RH et Recrutement"
+    },
+    "created": "2026-06-13T10:58:20Z",
+    "id": "5762333160",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc2MjMzMzE2MCIsInMiOiJuSVYwanVaNThSR25tX0pDRk5iYXlRIn0.3Lm52FdewmjhFu7RpU-SbaruUUJMy35Axpyhd_Dnjn4",
+    "redirect_url": "https://www.adzuna.fr/details/5762333160?utm_medium=api&utm_source=f9dcc8d2",
+    "location": {
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ]
+    },
+    "description": "Au sein de l’équipe collecte, vous avez pour mission d’analyser et de valoriser l’ensemble des données de collecte pour permettre le développement des activités opérationnelles et pour garantir des reportings efficaces. Vous êtes en charge du suivi des bases donat.eur.rice.s et pilotez les projets d’innovation et d’optimisation des données. Vous menez les missions suivantes : Pilotage des projets datas · Réaliser le cadrage et la mise en place du plan d’action, avec l’appui du responsable de la…",
+    "contract_type": "contract",
+    "salary_is_predicted": "0",
+    "salary_max": 40000,
+    "latitude": 43.36309,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_min": 36000,
+    "title": "Data Analyst - Fundraising F/H",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "SOS MEDITERRANEE"
+    },
+    "longitude": 5.34528
+  },
+  {
+    "category": {
+      "tag": "unknown",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Unknown"
+    },
+    "latitude": 43.36309,
+    "id": "5779496146",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-06-27T23:20:47Z",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc3OTQ5NjE0NiIsInMiOiJuSVYwanVaNThSR25tX0pDRk5iYXlRIn0.QF4GtwAlunLwk2FmbGuirE0v3XjzHJmpW6pFDHEmjzk",
+    "company": {
+      "display_name": "Airbus",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "redirect_url": "https://www.adzuna.fr/details/5779496146?utm_medium=api&utm_source=f9dcc8d2",
+    "title": "Data Analyst - Export Control & National Security (M/F)",
+    "location": {
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ]
+    },
+    "description": "Job Description: Take off with Airbus Helicopters! Airbus Helicopters is looking for a Data Governance Responsible - Export Control & National Security (f/m) to join our team based in Marignane, France. You will join ETJD, a dynamic and exciting engineering department with teams managing for ET: Export Control & National Security Classification Export Control & National Security Flow Management Data Leadership & Quality ​ You will be joining the team of Export Control & National Security Flow M…",
+    "longitude": 5.34528,
+    "salary_is_predicted": "0",
+    "contract_time": "full_time"
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4NTE5NTQxMiIsInMiOiJuSVYwanVaNThSR25tX0pDRk5iYXlRIn0.4JMYwGEfqikUq09OO_Q8s6ZiAD8o3O7xXDAQqhVTg08",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Klanik"
+    },
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "display_name": "Allauch, Marseille",
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "redirect_url": "https://www.adzuna.fr/details/5785195412?utm_medium=api&utm_source=f9dcc8d2",
+    "title": "Product Owner Data H/F",
+    "description": "un collectif où chacun peut trouver sa place. En témoignent nos filiales : * Klanik Esport : club Esport & agence de gamification; * Korner : incubateur de startups tech; * Kampus : organisme de formation certifié Qualiopi * l'Act'In Klanik, rôles qui permettent à nos collaborateurs d'enrichir leur expérience et de faire vivre leurs passions, au-delà de leurs missions. Notre culture est résumée par cette phrase, souvent apposée sous notre logo : Human-Made Technology. La tech oui, mais une tech…",
+    "longitude": 5.38169,
+    "contract_type": "contract",
+    "salary_is_predicted": "0",
+    "category": {
+      "tag": "it-jobs",
+      "label": "Emplois Informatique",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "latitude": 43.27002,
+    "id": "5785195412",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-07-02T10:13:41Z"
+  },
+  {
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "created": "2026-07-02T10:13:42Z",
+    "id": "5785195464",
+    "latitude": 43.27002,
+    "category": {
+      "tag": "it-jobs",
+      "label": "Emplois Informatique",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "salary_is_predicted": "0",
+    "longitude": 5.38169,
+    "description": "un collectif où chacun peut trouver sa place. En témoignent nos filiales : * Klanik Esport : club Esport & agence de gamification; * Korner : incubateur de startups tech; * Kampus : organisme de formation certifié Qualiopi * l'Act'In Klanik, rôles qui permettent à nos collaborateurs d'enrichir leur expérience et de faire vivre leurs passions, au-delà de leurs missions. Notre culture est résumée par cette phrase, souvent apposée sous notre logo : Human-Made Technology. La tech oui, mais une tech…",
+    "contract_type": "contract",
+    "redirect_url": "https://www.adzuna.fr/details/5785195464?utm_medium=api&utm_source=f9dcc8d2",
+    "title": "Chef de projet Data H/F",
+    "location": {
+      "display_name": "Allauch, Marseille",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ]
+    },
+    "company": {
+      "display_name": "Klanik",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoibklWMGp1WjU4UkdubV9KQ0ZOYmF5USIsImkiOiI1Nzg1MTk1NDY0In0.dzrUcayVRXAXXn3Oxr1WXhJ2xTNk4q7uRklhGHCH5wE"
+  },
+  {
+    "created": "2026-07-02T11:37:34Z",
+    "id": "5785270722",
+    "category": {
+      "tag": "it-jobs",
+      "label": "Emplois Informatique",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "salary_is_predicted": "0",
+    "contract_type": "permanent",
+    "description": "CITECH recrute ! Vous souhaitez mettre vos compétences techniques au service d’un projet d’envergure dans un environnement à très haute disponibilité et dans un domaine réglementé ? Alors cette mission est faite pour vous ! Nous recherchons un(e) Administrateur Modern Data Platform / Ingénieur Data (H/F) pour renforcer l'équipe de l’un de nos clients majeurs dans le secteur des services en ligne. Description du poste Vos missions seront les suivantes : Assurer la maintenance, l'évolution et le …",
+    "redirect_url": "https://www.adzuna.fr/details/5785270722?utm_medium=api&utm_source=f9dcc8d2",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ],
+      "display_name": "Allauch, Marseille",
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoibklWMGp1WjU4UkdubV9KQ0ZOYmF5USIsImkiOiI1Nzg1MjcwNzIyIn0.Ff_os0ZmO_qnRk8B9yzUEq4Q7AF9yL2-XQJyM_oFRSU",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_min": 40000,
+    "latitude": 43.29834,
+    "salary_max": 50000,
+    "longitude": 5.38322,
+    "title": "Administrateur Modern Data Platform / Ingénieur Data F/H",
+    "company": {
+      "display_name": "CITECH",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "category": {
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "label": "Unknown",
+      "tag": "unknown"
+    },
+    "created": "2026-06-30T03:50:48Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "id": "5781579591",
+    "latitude": 43.29834,
+    "redirect_url": "https://www.adzuna.fr/details/5781579591?utm_medium=api&utm_source=f9dcc8d2",
+    "title": "Coach Agile Data - Freelance",
+    "location": {
+      "display_name": "Allauch, Marseille",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ]
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Collective.work"
+    },
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc4MTU3OTU5MSIsInMiOiJuSVYwanVaNThSR25tX0pDRk5iYXlRIn0.5DRfslJr002XYaej9Y7U61qLI0p3jRjJ6k7t7BEHlPI",
+    "contract_time": "full_time",
+    "salary_is_predicted": "0",
+    "longitude": 5.38322,
+    "description": "Description du poste  Contexte et Mission Générale Au sein de notre direction Data, nous recherchons un(e) Coach Agile Data pour accompagner la transformation de nos équipes et optimiser notre delivery. Votre mission principale sera de piloter nos différentes Squads Data (Data Engineers, Data Scientists, Analysts, Product Owners), d’aligner les processus opérationnels de delivery et de garantir le rythme ainsi que l'efficacité des sprints. Véritable facilitateur, vous ancrerez la culture agile …",
+    "contract_type": "contract"
+  },
+  {
+    "latitude": 43.36309,
+    "created": "2026-06-03T23:22:57Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "id": "5751129848",
+    "category": {
+      "tag": "unknown",
+      "label": "Unknown",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "description": "Job Description: Envolez-vous avec Airbus Helicopters ! Airbus Helicopters recherche un(e) Technicien(ne) Instrumentation Essais en Vol (f/h) pour rejoindre notre service Instrumentation d’essais en vol basé à Marignane, France . Rejoignez-nous pour façonner l'avenir de l'aéronautique et contribuer à protéger des vies lors des missions accomplies grâce à nos hélicoptères. Le site de Marignane, 3ème site industriel français, près de Marseille et d'Aix-en-Provence se transforme en profondeur pour…",
+    "longitude": 5.34528,
+    "contract_time": "full_time",
+    "salary_is_predicted": "0",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc1MTEyOTg0OCIsInMiOiJuSVYwanVaNThSR25tX0pDRk5iYXlRIn0.TTY1-a9G5QBRUPEhKwuz011kJyjSN8zy531DGzPrfWA",
+    "redirect_url": "https://www.adzuna.fr/details/5751129848?utm_medium=api&utm_source=f9dcc8d2",
+    "title": "ET20A Technicien Instrumentation Essais En Vol (IEV) (h/f)",
+    "location": {
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ]
+    },
+    "company": {
+      "display_name": "Airbus",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    }
+  },
+  {
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoibklWMGp1WjU4UkdubV9KQ0ZOYmF5USIsImkiOiI1NzI4NDQxMjM4In0.I08cQwvAydZ8XIN6LZbtXyETXp1zXkgiYhEg1cqPkZI",
+    "redirect_url": "https://www.adzuna.fr/details/5728441238?utm_medium=api&utm_source=f9dcc8d2",
+    "location": {
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "display_name": "Allauch, Marseille",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille",
+        "Allauch"
+      ]
+    },
+    "description": "Présentation de la société Crée il y a 15 ans, Externatic est l'un des 1ers cabinets de recrutement spécialisés \"Informatique, Data & Cybersécurité\" à voir le jour en France. Notre credo est simple : \"permettre à nos candidats, via notre réseau, d'accéder au marché caché et d'être recruté uniquement au sein d'entreprises finales (0% d'ESN) \" . Externatic en bref : 15 ans de professionnalisme sur le recrutement \"tech\" externalisé pour des entreprises HORS ESN Près de 300 postes ouverts en perman…",
+    "salary_is_predicted": "0",
+    "category": {
+      "tag": "it-jobs",
+      "label": "Emplois Informatique",
+      "__CLASS__": "Adzuna::API::Response::Category"
+    },
+    "id": "5728441238",
+    "created": "2026-05-13T22:57:25Z",
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "Externatic"
+    },
+    "title": "Product Owner Paie",
+    "longitude": 5.38169,
+    "contract_time": "full_time",
+    "salary_max": 50000,
+    "latitude": 43.27002,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_min": 45000
+  },
+  {
+    "company": {
+      "display_name": "Externatic",
+      "__CLASS__": "Adzuna::API::Response::Company"
+    },
+    "title": "Product Owner Paie F/H",
+    "longitude": 5.34528,
+    "salary_max": 45000,
+    "latitude": 43.36309,
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "salary_min": 45000,
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTc2NTM2MTAzNCIsInMiOiJuSVYwanVaNThSR25tX0pDRk5iYXlRIn0.j6UDp8VtGD6aeBRyhw-fFh9PK_nciOqQfHdhkRpsdME",
+    "redirect_url": "https://www.adzuna.fr/details/5765361034?utm_medium=api&utm_source=f9dcc8d2",
+    "location": {
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ],
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location"
+    },
+    "description": "Accompagnée par le cabinet de recrutement Externatic, cette entreprise conçoit et déploie des solutions SIRH en mode SaaS, pensées pour simplifier et moderniser le quotidien des équipes Ressources Humaines. Forte d’une expertise croisée entre métier RH et technologies web, elle s’adresse principalement à des organisations de taille intermédiaire, en leur proposant des solutions clés en main, robustes et évolutives. Portée par une culture d’innovation et une volonté constante d’amélioration, cet…",
+    "contract_type": "permanent",
+    "salary_is_predicted": "0",
+    "category": {
+      "label": "Emplois Consultants",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "consultancy-jobs"
+    },
+    "id": "5765361034",
+    "created": "2026-06-16T11:34:39Z"
+  },
+  {
+    "longitude": 5.34528,
+    "description": "Job Description & Summary PwC, cabinet pluridisciplinaire, rassemble 7 000 collaborateurs en France et au Maghreb, au sein d’un réseau mondial de plus de 364 000 personnes dans 136 pays. Chaque jour, nous exerçons des métiers d’excellence pour concrétiser notre ambition : être utiles à nos clients et accélérateurs de mouvement. Dans un monde en constante évolution, nous investissons dans le développement de nos équipes avec une proposition de valeur forte : Grow here . Go further . Un engagemen…",
+    "contract_time": "full_time",
+    "salary_is_predicted": "0",
+    "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoibklWMGp1WjU4UkdubV9KQ0ZOYmF5USIsImkiOiI1NjA3ODMzMjc1In0.97Fc2Yuhb1BqYKNMHDdIpgk4YXGym7y2aQ1qmG4XETE",
+    "redirect_url": "https://www.adzuna.fr/details/5607833275?utm_medium=api&utm_source=f9dcc8d2",
+    "title": "Manager IA F/H",
+    "location": {
+      "display_name": "Marseille, Bouches-du-Rhône",
+      "__CLASS__": "Adzuna::API::Response::Location",
+      "area": [
+        "France",
+        "Provence-Alpes-Côte d'Azur",
+        "Bouches-du-Rhône",
+        "Marseille"
+      ]
+    },
+    "company": {
+      "__CLASS__": "Adzuna::API::Response::Company",
+      "display_name": "PricewaterhouseCoopers"
+    },
+    "latitude": 43.36309,
+    "created": "2026-01-31T21:44:10Z",
+    "__CLASS__": "Adzuna::API::Response::Job",
+    "id": "5607833275",
+    "category": {
+      "label": "Emplois Consultants",
+      "__CLASS__": "Adzuna::API::Response::Category",
+      "tag": "consultancy-jobs"
+    }
+  }
+]
