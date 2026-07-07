@@ -1,6 +1,6 @@
 import os
 import json
-
+from datetime import date 
 from client.adzuna import (
     fetch_adzuna_jobs,
     job_names,
@@ -29,7 +29,8 @@ def extract():
 
     os.makedirs("data/raw", exist_ok=True)
 
-    output_path = "data/raw/jobs.json"
+    date = date.today().isoformat()
+    output_path = "data/raw/jobs_{today}.json"
 
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(all_jobs, f, indent=2, ensure_ascii=False)
