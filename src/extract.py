@@ -7,7 +7,6 @@ from client.adzuna import (
     max_pages,
 )
 
-
 def extract():
     all_jobs = []
 
@@ -29,8 +28,8 @@ def extract():
 
     os.makedirs("data/raw", exist_ok=True)
 
-    date = date.today().isoformat()
-    output_path = "data/raw/jobs_{today}.json"
+    today = date.today().isoformat()
+    output_path = f"data/raw/jobs_{today}.json"
 
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(all_jobs, f, indent=2, ensure_ascii=False)

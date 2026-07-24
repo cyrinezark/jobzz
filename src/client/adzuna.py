@@ -7,7 +7,7 @@ load_dotenv()
 APP_ID = os.getenv("ADZUNA_APP_ID")
 APP_KEY = os.getenv("ADZUNA_APP_KEY")
 
-job_names = ["data scientist", "data engineer", "data analyst"]
+job_names = ["data scientist", "data engineer", "data analyst", "alternance"]
 max_pages = 50
 country = "fr" 
 
@@ -21,5 +21,6 @@ def fetch_adzuna_jobs(job_names, page):
         "where": "marseille",
     }
     response = requests.get(url, params=params)
+    print(response.text)
     response.raise_for_status()
     return response.json()
