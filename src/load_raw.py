@@ -25,7 +25,7 @@ def load_raw():
     with open(filepath, "r", encoding="utf-8") as f:
         jobs = json.load(f)
 
-    conn =psycopg2.connect (
+    conn =psycopg2.connect ( #connexion w postgres with the same credentials as docker 
         host=DB_HOST,
         port=DB_PORT,
         user=DB_USER,
@@ -37,12 +37,12 @@ def load_raw():
     inserted = 0
     for job in jobs: 
         cur.execute(
-            "INSERT INTO raw_jobs (source, payload) VALUES (%s, %s)",
+            "INSERT INTO raw_jobs (source, payload) VALUES (%s, %s)", #% place holder to fill safely the db !!!!
             ("adzuna", json.dumps(job)),
         )
-        inserted = += 1
+        inserted += 1
 
-    conn.commit()
+    conn.commit() #postgres doesn't insert until commit
     cur.close()
     conn.close()
 
